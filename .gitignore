@@ -1,0 +1,7 @@
+# Ignore generated figures and large data
+figure_data/
+
+# (optional) also ignore temporary files
+*.tmp
+*.log
+*.DS_Store
